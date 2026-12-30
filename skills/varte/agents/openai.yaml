@@ -1,0 +1,7 @@
+interface:
+  display_name: "Varte"
+  short_description: "Find saved environment files and variable names"
+  default_prompt: "Use $varte to open my saved environment files dashboard."
+
+policy:
+  allow_implicit_invocation: true
