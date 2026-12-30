@@ -3,6 +3,17 @@ import { Header, Footer } from "@/components/chrome";
 import "./globals.css";
 import "./landing.css";
 export const metadata: Metadata = {
+  openGraph: {
+    type: "website",
+    siteName: "Vathavaran",
+    images: [{
+      url: "https://vathavaran-variable.vercel.app/share.png",
+      width: 1200,
+      height: 630,
+      alt: "Vathavaran · Encrypted environment files for GitHub",
+    }],
+  },
+  twitter: { card: "summary_large_image" },
   title: {
     default: "Vathavaran — Your environment, in sync",
     template: "%s · Vathavaran",
